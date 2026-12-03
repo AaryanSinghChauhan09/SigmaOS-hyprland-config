@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-//! Hyprland Wayland Compositor Configuration Engine for SigmaOS Omarchy Persona.
+//! Hyprland Wayland Compositor Configuration Engine for SigmaOS SigmaOS Persona.
 //!
 //! Provides parsing, validation, and theme generation for:
 //! - Keybindings (modifiers, dispatchers, commands)
@@ -244,7 +244,7 @@ impl HyprlandConfig {
 
     /// Render Catppuccin Mocha / Wallust color variables in Hyprland config format.
     pub fn render_catppuccin_colors() -> String {
-        r#"# Catppuccin Mocha Color Palette for Omarchy Hyprland
+        r#"# Catppuccin Mocha Color Palette for SigmaOS Hyprland
 $rosewater = rgb(f5e0dc)
 $flamingo  = rgb(f2cdcd)
 $pink      = rgb(f5c2e7)
@@ -310,7 +310,7 @@ mod tests {
     #[test]
     fn test_config_parsing() {
         let conf = r#"
-        # Sample Omarchy Config
+        # Sample SigmaOS Config
         $mainMod = SUPER
         source = ~/.config/hypr/monitors.conf
         exec-once = waybar

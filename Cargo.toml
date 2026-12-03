@@ -2,7 +2,7 @@
 name = "sigmaos_hyprland_config"
 version = "0.1.0"
 edition = "2021"
-description = "Hyprland Wayland compositor configuration parser, validator, and theme injector for Omarchy persona"
+description = "Hyprland Wayland compositor configuration parser, validator, and theme injector for SigmaOS persona"
 
 [lib]
 name = "sigmaos_hyprland_config"
