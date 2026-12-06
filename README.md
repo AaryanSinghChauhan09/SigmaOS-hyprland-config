@@ -1,10 +1,10 @@
 # SigmaOS Hyprland Config
 
-> Hyprland Wayland compositor configuration for SigmaOS Omarchy persona
+> Hyprland Wayland compositor configuration for SigmaOS
 
 ## Overview
 
-This repository contains the Hyprland Wayland compositor configuration for the SigmaOS Omarchy persona, including keybindings, window rules, monitor configuration, and theme integration with Wallust.
+This repository contains the Hyprland Wayland compositor configuration for SigmaOS, including keybindings, window rules, monitor configuration, and theme integration with Wallust.
 
 ## Features
 
