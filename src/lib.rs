@@ -113,10 +113,19 @@ impl MonitorConfig {
         let (width, height, refresh_rate) = if res_part.contains('x') {
             let mut dims = res_part.split('@');
             let wh = dims.next().unwrap_or("1920x1080");
-            let hz = dims.next().and_then(|h| h.parse::<u32>().ok()).unwrap_or(60);
+            let hz = dims
+                .next()
+                .and_then(|h| h.parse::<u32>().ok())
+                .unwrap_or(60);
             let mut wh_parts = wh.split('x');
-            let w = wh_parts.next().and_then(|w| w.parse::<u32>().ok()).unwrap_or(1920);
-            let h = wh_parts.next().and_then(|h| h.parse::<u32>().ok()).unwrap_or(1080);
+            let w = wh_parts
+                .next()
+                .and_then(|w| w.parse::<u32>().ok())
+                .unwrap_or(1920);
+            let h = wh_parts
+                .next()
+                .and_then(|h| h.parse::<u32>().ok())
+                .unwrap_or(1080);
             (w, h, hz)
         } else {
             (1920, 1080, 60)
@@ -173,33 +182,49 @@ impl HyprlandConfig {
             // Variable assignment: $var = value
             if line.starts_with('$') {
                 if let Some((k, v)) = line.split_once('=') {
-                    config.variables.insert(k.trim().to_string(), v.trim().to_string());
+                    config
+                        .variables
+                        .insert(k.trim().to_string(), v.trim().to_string());
                 }
                 continue;
             }
 
             // Source imports
-            if let Some(rest) = line.strip_prefix("source = ").or_else(|| line.strip_prefix("source=")) {
+            if let Some(rest) = line
+                .strip_prefix("source = ")
+                .or_else(|| line.strip_prefix("source="))
+            {
                 config.sources.push(rest.trim().to_string());
                 continue;
             }
 
             // Exec-once autostart
-            if let Some(rest) = line.strip_prefix("exec-once = ").or_else(|| line.strip_prefix("exec-once=")) {
+            if let Some(rest) = line
+                .strip_prefix("exec-once = ")
+                .or_else(|| line.strip_prefix("exec-once="))
+            {
                 config.exec_once.push(rest.trim().to_string());
                 continue;
             }
 
             // Environment variables: env = KEY, VAL
-            if let Some(rest) = line.strip_prefix("env = ").or_else(|| line.strip_prefix("env=")) {
+            if let Some(rest) = line
+                .strip_prefix("env = ")
+                .or_else(|| line.strip_prefix("env="))
+            {
                 if let Some((k, v)) = rest.split_once(',') {
-                    config.env_vars.insert(k.trim().to_string(), v.trim().to_string());
+                    config
+                        .env_vars
+                        .insert(k.trim().to_string(), v.trim().to_string());
                 }
                 continue;
             }
 
             // Monitor rule: monitor = name, res, pos, scale
-            if let Some(rest) = line.strip_prefix("monitor = ").or_else(|| line.strip_prefix("monitor=")) {
+            if let Some(rest) = line
+                .strip_prefix("monitor = ")
+                .or_else(|| line.strip_prefix("monitor="))
+            {
                 if let Some(m) = MonitorConfig::parse_line(rest) {
                     config.monitors.push(m);
                 }
@@ -207,7 +232,10 @@ impl HyprlandConfig {
             }
 
             // Bind rule: bind = MODS, KEY, DISPATCHER, ARG
-            if let Some(rest) = line.strip_prefix("bind = ").or_else(|| line.strip_prefix("bind=")) {
+            if let Some(rest) = line
+                .strip_prefix("bind = ")
+                .or_else(|| line.strip_prefix("bind="))
+            {
                 let parts: Vec<&str> = rest.splitn(4, ',').map(|s| s.trim()).collect();
                 if parts.len() >= 3 {
                     let mods = Modifiers::parse(parts[0]);
@@ -225,7 +253,8 @@ impl HyprlandConfig {
             }
 
             // Window rules: windowrule = RULE, REGEX or windowrulev2 = RULE, REGEX
-            if let Some(rest) = line.strip_prefix("windowrule = ")
+            if let Some(rest) = line
+                .strip_prefix("windowrule = ")
                 .or_else(|| line.strip_prefix("windowrule="))
                 .or_else(|| line.strip_prefix("windowrulev2 = "))
                 .or_else(|| line.strip_prefix("windowrulev2="))
@@ -294,7 +323,10 @@ mod tests {
         assert_eq!(Dispatcher::parse("exec"), Dispatcher::Exec);
         assert_eq!(Dispatcher::parse("killactive"), Dispatcher::KillActive);
         assert_eq!(Dispatcher::parse("workspace"), Dispatcher::Workspace);
-        assert_eq!(Dispatcher::parse("movetoworkspace"), Dispatcher::MoveToWorkspace);
+        assert_eq!(
+            Dispatcher::parse("movetoworkspace"),
+            Dispatcher::MoveToWorkspace
+        );
     }
 
     #[test]

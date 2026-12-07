@@ -3,7 +3,6 @@
 //! SigmaOS-native component
 //! management including window rules, workspace management, and keybindings.
 
-
 extern crate alloc;
 use alloc::collections::BTreeMap;
 use alloc::string::String;
