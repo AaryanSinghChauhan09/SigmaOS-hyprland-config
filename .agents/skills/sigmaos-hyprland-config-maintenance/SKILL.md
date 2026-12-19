@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hyprland-config-maintenance
-description: Maintain SigmaOS-hyprland-config (system): Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration
+description: "Maintain SigmaOS-hyprland-config (system): Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration"
 ---
 
 # SigmaOS-hyprland-config Maintenance & Parity Skill
