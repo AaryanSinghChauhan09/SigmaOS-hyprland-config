@@ -4,7 +4,7 @@ Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, 
 
 ## Overview
 
-`SigmaOS-hyprland-config` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-hyprland-config` — Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
