@@ -84,7 +84,7 @@ hyprctl reload
 
 ## Development
 
-See [SigmaOS Development Guide](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki/Development) for general guidelines.
+See [SigmaOS Development Guide](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki/development-guidelines) for general guidelines.
 
 ## License
 
