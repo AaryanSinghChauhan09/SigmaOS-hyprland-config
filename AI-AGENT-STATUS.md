@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-hyprland-config
 - **Description:** Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration
-- **Implementation:** Rust crate — 3 source file(s), ~1010 LOC
+- **Implementation:** Rust — 4 source file(s), ~1065 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
 - **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
