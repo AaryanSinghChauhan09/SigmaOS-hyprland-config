@@ -4,7 +4,7 @@ Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, 
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-hyprland-config`
 - **Maturity:** Implemented
 - **Language:** rust
 
