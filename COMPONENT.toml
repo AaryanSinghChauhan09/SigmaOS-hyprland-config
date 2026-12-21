@@ -7,7 +7,7 @@ description = "Hyprland Wayland compositor configuration for SigmaOS persona wit
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-hyprland-config"]
 depends_on = []
 
 [maturity]
