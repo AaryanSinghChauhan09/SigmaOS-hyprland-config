@@ -3,7 +3,7 @@ name = "sigmaos_hyprland_config"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Hyprland Wayland compositor configuration parser, validator, and theme injector for SigmaOS persona"
+description = "Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration"
 
 [lib]
 name = "sigmaos_hyprland_config"
