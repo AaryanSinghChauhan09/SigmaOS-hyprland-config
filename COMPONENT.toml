@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
