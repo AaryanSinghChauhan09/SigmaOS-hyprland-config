@@ -88,7 +88,7 @@ See [SigmaOS Development Guide](https://github.com/AaryanSinghChauhan09/SigmaOS/
 
 ## License
 
-MIT OR GPL-2.0 — Free and Open Source Software.
+GPL-3.0-or-later — Free and Open Source Software.
 © SigmaOS Contributors
 
 ## See Also
