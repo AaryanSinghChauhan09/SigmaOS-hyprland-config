@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integr
- Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integr
+ SigmaOS component: Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integr
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
