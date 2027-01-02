@@ -1,6 +1,7 @@
 ## SigmaOS-hyprland-config
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-hyprland-config — Development Plan
 - [hyprland-config_Wiki](hyprland-config_Wiki.md) — SigmaOS-hyprland-config Component Wiki
 
 ## Fleet
